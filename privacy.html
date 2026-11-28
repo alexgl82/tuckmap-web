@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - TuckMap</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            line-height: 1.6;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1 {
+            color: #2c3e50;
+            border-bottom: 2px solid #3498db;
+            padding-bottom: 10px;
+        }
+        .language-selector {
+            text-align: center;
+            margin: 20px 0;
+        }
+        .language-selector button {
+            padding: 10px 20px;
+            margin: 0 10px;
+            background-color: #3498db;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+        .language-selector button:hover {
+            background-color: #2980b9;
+        }
+        .language-selector button.active {
+            background-color: #2c3e50;
+        }
+        .content {
+            display: none;
+        }
+        .content.active {
+            display: block;
+        }
+        .updated {
+            color: #7f8c8d;
+            font-style: italic;
+        }
+        p {
+            margin: 15px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="language-selector">
+        <button onclick="showLanguage('en')" id="btn-en" class="active">English</button>
+        <button onclick="showLanguage('ru')" id="btn-ru">Русский</button>
+    </div>
+
+    <div id="content-en" class="content active">
+        <h1>Privacy Policy</h1>
+        <p class="updated">Last updated: June 03, 2026</p>
+
+        <p>TuckMap is a simple offline app for organizing your household items.</p>
+
+        <p><strong>What data we collect:</strong><br>
+        The app stores your items, photos, and box information locally on your device only.</p>
+
+        <p><strong>What we do with your data:</strong><br>
+        Nothing. All data stays on your device. We don't collect, transmit, or share any information.</p>
+
+        <p><strong>No advertising or tracking:</strong><br>
+        TuckMap does not use any advertising SDKs, ad networks, or advertising identifiers.</p>
+
+        <p><strong>Permissions:</strong><br>
+        • Camera - to photograph items and scan QR codes<br>
+        • Storage - to save and access photos</p>
+
+        <p><strong>Contact:</strong> support@bitcode.ru</p>
+    </div>
+
+    <div id="content-ru" class="content">
+        <h1>Политика конфиденциальности</h1>
+        <p class="updated">Последнее обновление: 03 июня 2026</p>
+
+        <p>"Моя кладовка" - это простое офлайн-приложение для организации ваших домашних вещей.</p>
+
+        <p><strong>Какие данные мы собираем:</strong><br>
+        Приложение хранит ваши предметы, фотографии и информацию о коробках локально на вашем устройстве.</p>
+
+        <p><strong>Что мы делаем с вашими данными:</strong><br>
+        Ничего. Все данные остаются на вашем устройстве. Мы не собираем, не передаем и не делимся никакой информацией.</p>
+
+        <p><strong>Реклама и трекинг:</strong><br>
+        TuckMap не использует рекламные SDK, рекламные сети и рекламные идентификаторы.</p>
+
+        <p><strong>Разрешения:</strong><br>
+        • Камера - для фотографирования предметов и сканирования QR-кодов<br>
+        • Хранилище - для сохранения и доступа к фотографиям</p>
+
+        <p><strong>Контакты:</strong> support@bitcode.ru</p>
+    </div>
+
+    <script>
+        function showLanguage(lang) {
+            document.getElementById('content-en').classList.remove('active');
+            document.getElementById('content-ru').classList.remove('active');
+            document.getElementById('btn-en').classList.remove('active');
+            document.getElementById('btn-ru').classList.remove('active');
+            
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
